@@ -20,7 +20,10 @@ classifiers = [
 ]
 
 [tool.setuptools]
-py-modules = ["tonglyu", "tonglyu_mcp"]
+py-modules = ["tonglyu", "tonglyu_mcp", "tonglyu_cli"]
+
+[project.scripts]
+tonglyu = "tonglyu_cli:main"
 
 [project.urls]
 Homepage = "https://github.com/tanbopiao/tonglyu"

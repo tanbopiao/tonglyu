@@ -81,10 +81,27 @@ print(verify_archive("ledger.jsonl"))  # {'ok': True, 'count': 1, 'broken_at': N
 ## MCP 服务
 
 ```bash
-python tonglyu_mcp.py
+tonglyu serve        # 或 python tonglyu_mcp.py
 ```
 
 以 stdio JSON-RPC（MCP 协议）暴露七个工具：`shenyin_extract` / `jingye_map` / `huitong_coupling` / `jiming_continuity` / `anbu_plan` / `jinkui_archive` / `jinkui_verify`。任何支持 MCP 的客户端均可直接挂载。
+
+## 命令行（CLI）
+
+安装后提供 `tonglyu` 命令，八个子命令对应全部算子：
+
+```bash
+tonglyu extract "0.0,0.098,..." --rate 128 --top 2   # R0 审音
+tonglyu map '[...]' --boundary periodic               # R1 经野
+tonglyu coupling '[...]' --tol 0.05                   # R2 会通
+tonglyu continuity '[...]' --core-ratio 3             # R3 继明
+tonglyu plan '[...]' '[...]' --threshold 0.05         # R4 安步
+tonglyu archive ledger.jsonl --state '{"t":1}'        # R5 金匮·追加
+tonglyu verify ledger.jsonl                           # R5 金匮·核验
+tonglyu serve                                         # MCP stdio 服务
+```
+
+输入支持逗号分隔数字序列或 `@file.json` 引用文件；`archive --state @` 从 stdin 读状态。
 
 ## 测试
 
