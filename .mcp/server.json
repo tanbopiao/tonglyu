@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.tanbopiao/tonglyu",
-  "description": "Tonglyu scene-resonance-topology modeling operator suite (R0-R5). Pure stdlib single file, with MCP stdio service.",
+  "description": "Tonglyu scene-resonance-topology modeling operator suite (R0-R5). Pure stdlib, MCP stdio service.",
   "title": "tonglyu 同律",
   "version": "0.1.0",
   "websiteUrl": "https://github.com/tanbopiao/tonglyu",
