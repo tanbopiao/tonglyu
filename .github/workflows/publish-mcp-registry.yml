@@ -1,0 +1,27 @@
+name: Publish to MCP Registry
+
+on:
+  push:
+    branches: [master]
+    paths: [".mcp/server.json"]
+  workflow_dispatch:
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install mcp-publisher
+        # pinned to v1.8.24: v1.8.25 released 2026-12-11 with empty assets, latest/download 404s
+        run: |
+          curl -fsSL "https://github.com/modelcontextprotocol/registry/releases/download/v1.8.24/mcp-publisher_linux_amd64.tar.gz" | tar xz mcp-publisher
+          chmod +x mcp-publisher
+      - name: Validate
+        run: ./mcp-publisher validate .mcp/server.json
+      - name: Login (GitHub OIDC, no secrets)
+        run: ./mcp-publisher login github-oidc
+      - name: Publish
+        run: ./mcp-publisher publish .mcp/server.json
