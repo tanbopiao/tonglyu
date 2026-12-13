@@ -1,5 +1,7 @@
 # 同律 tonglyu
 
+mcp-name: io.github.tanbopiao/tonglyu
+
 > 同律度量衡。——《尚书·舜典》
 
 > 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准

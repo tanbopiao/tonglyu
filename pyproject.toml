@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "tonglyu"
-version = "0.1.0"
+version = "0.1.1"
 description = "同律 tonglyu —— 场·谐振·拓扑建模算子组（R0-R5），纯标准库单文件，附 MCP stdio 服务"
 readme = "README.md"
 license = {text = "Apache-2.0"}

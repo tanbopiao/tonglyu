@@ -3,13 +3,13 @@
   "name": "io.github.tanbopiao/tonglyu",
   "description": "Tonglyu scene-resonance-topology modeling operator suite (R0-R5). Pure stdlib, MCP stdio service.",
   "title": "tonglyu 同律",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "websiteUrl": "https://github.com/tanbopiao/tonglyu",
   "packages": [
     {
       "registryType": "pypi",
       "identifier": "tonglyu",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "transport": {
         "type": "stdio"
       }
